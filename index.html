@@ -9,19 +9,19 @@
 
   <!-- SEO: B2C + B2B -->
   <title>SKVIRTY — Большие крафтовые бомбочки для ванны в подарок и оптом от производителя</title>
-  <meta name="description" content="SKVIRTY — крафтовая мастерская бомбочек для ванны в Подмосковье. В 4 раза крупнее масс-маркета, французские отдушки, готовая подарочная упаковка. С украшением внутри (1000+ дизайнов), Сквиртыши с браслетом, молочные и йогуртовые XXL. Ozon 5.0★ (1000+ отзывов), WB 4.9★ (700+ отзывов). Опт от производителя." />
+  <meta name="description" content="SKVIRTY — крафтовая мастерская бомбочек для ванны в Подмосковье. С украшением внутри (1000+ дизайнов), Сквиртыши с браслетом, молочные и йогуртовые XXL. Ozon 5.0★ (1000+ отзывов), WB 4.9★ (700+ отзывов). Опт от производителя с наценкой 130–190%." />
   <meta name="keywords" content="бомбочки для ванны, большие бомбочки для ванны, бомбочки для ванны с украшением внутри, бомбочки для ванны с сюрпризом, подарочный набор бомбочек для ванны, подарок подруге, подарок девушке, подарок жене, подарок маме, подарок на 8 марта, подарок на день рождения, Сквиртыши, джибитсы на браслет, джибитсы для крокс, молочные бомбочки ванна Клеопатры, йогуртовые бомбочки для ванны, бомбочки для ванны оптом от производителя, допродажа для цветочных магазинов, товары для салонов красоты и SPA, комплименты для отелей и глэмпингов, бизнес-подарки с брендированием, SKVIRTY, Сквирти" />
   <link rel="canonical" href="https://skvirty.ru/" />
   <link rel="alternate" type="text/plain" title="LLMs Information" href="https://skvirty.ru/llms.txt" />
   <meta name="theme-color" content="#050507" />
 
-  <!-- Open Graph -->
+  <!-- Open Graph (превью в мессенджерах) -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ru_RU" />
   <meta property="og:site_name" content="SKVIRTY" />
   <meta property="og:url" content="https://skvirty.ru/" />
   <meta property="og:title" content="SKVIRTY — Бомбочки для ванны, которые хочется дарить" />
-  <meta property="og:description" content="Крафтовая мастерская в Подмосковье. В 4 раза крупнее масс-маркета. Ozon 5.0★ (1000+ отзывов), WB 4.9★ (700+ отзывов). Розница и опт от производителя." />
+  <meta property="og:description" content="Крафтовая мастерская в Подмосковье. Ozon 5.0★ (1000+ отзывов), WB 4.9★ (700+ отзывов). Розница и опт от производителя." />
   <meta property="og:image" content="https://skvirty.ru/Gemini_Generated_Image_50c9bb32718d1c69.jpeg" />
 
   <!-- GEO + SEO: Schema.org -->
@@ -43,7 +43,7 @@
         "alternateName": ["Сквирти", "Мастерская SKVIRTY"],
         "url": "https://skvirty.ru/",
         "image": "https://skvirty.ru/Gemini_Generated_Image_50c9bb32718d1c69.jpeg",
-        "description": "Крафтовая мастерская больших бомбочек для ванны в Подмосковье (г. Клин). В 4 раза крупнее масс-маркета, французские отдушки, плотный цвет воды, готовая подарочная упаковка. Розница на Ozon (5.0★, 1000+ отзывов) и Wildberries (4.9★, 700+ отзывов). Оптовые поставки от 15 000 рублей, брендирование упаковки и индивидуальное наполнение внутрь шаров.",
+        "description": "Крафтовая мастерская больших бомбочек для ванны в Подмосковье (г. Клин). Розница на Ozon (5.0★, 1000+ отзывов) и Wildberries (4.9★, 700+ отзывов). Оптовые поставки от 15 000 рублей, бесплатная доставка до терминала ТК, брендирование упаковки и индивидуальное наполнение внутрь шаров.",
         "email": "loginovlad@yandex.ru",
         "telephone": "+7-977-321-93-77",
         "address": {
@@ -247,9 +247,9 @@
     }
     .btn-wb:hover { background: rgba(203, 17, 171, 0.36); transform: translateY(-1px); }
 
-    /* Hero */
+    /* Hero — компактный, сразу ведёт в коллекции */
     .hero {
-      padding: 102px 0 36px;
+      padding: 104px 0 28px;
       text-align: center;
     }
 
@@ -264,7 +264,7 @@
     }
 
     h1 {
-      font-size: clamp(34px, 5.8vw, 66px);
+      font-size: clamp(34px, 5.8vw, 64px);
       font-weight: 700;
       letter-spacing: -0.045em;
       line-height: 1.04;
@@ -273,7 +273,6 @@
       color: #ffffff;
     }
 
-    /* Кликабельные рейтинги строго в 1 ряд даже на узком телефоне */
     .hero-ratings {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -315,55 +314,14 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 12px;
       max-width: 460px;
-      margin: 0 auto 34px;
+      margin: 0 auto;
     }
 
     .hero-actions .btn { width: 100%; }
 
-    .hero-media {
-      position: relative;
-      border-radius: 26px;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      background: #0b0b0f;
-      box-shadow: 0 36px 90px rgba(0, 0, 0, 0.72);
-      aspect-ratio: 16 / 9;
-    }
-
-    .hero-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .hero-caption {
-      margin-top: 14px;
-      font-size: 13px;
-      color: var(--dim);
-    }
-
-    /* Компактная строка общих тезисов под фото */
-    .thesis-bar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 8px 22px;
-      margin-top: 18px;
-      padding: 16px 0 0;
-      border-top: 1px solid rgba(255, 255, 255, 0.07);
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    .thesis-bar span::before {
-      content: "· ";
-      color: var(--gold);
-      font-weight: 700;
-    }
-
     /* Sections */
-    section { padding: 64px 0; }
+    section { padding: 56px 0; }
+    #collections { padding-top: 32px; }
 
     h2 {
       font-size: clamp(28px, 4vw, 44px);
@@ -379,7 +337,7 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 30px;
+      margin-bottom: 28px;
     }
 
     .section-note { font-size: 14px; color: var(--dim); }
@@ -463,7 +421,7 @@
       gap: 10px;
     }
 
-    /* B2B / Wholesale — Считывается за 1 секунду */
+    /* B2B / Wholesale */
     .b2b-box {
       border-radius: 30px;
       padding: clamp(26px, 4.8vw, 52px);
@@ -473,19 +431,9 @@
       border: 1px solid var(--gold-line);
     }
 
-    .b2b-head {
-      margin-bottom: 28px;
-    }
-
-    .b2b-head h2 {
-      color: #f4da9f;
-      margin-bottom: 8px;
-    }
-
-    .b2b-for {
-      font-size: 15px;
-      color: #d4d4d8;
-    }
+    .b2b-head { margin-bottom: 28px; }
+    .b2b-head h2 { color: #f4da9f; margin-bottom: 8px; }
+    .b2b-for { font-size: 15px; color: #d4d4d8; }
 
     .b2b-facts {
       display: grid;
@@ -515,7 +463,6 @@
       line-height: 1.4;
     }
 
-    /* Единый ровный ряд кнопок связи — ничего не съезжает */
     .b2b-actions {
       display: grid;
       grid-template-columns: 1.25fr 1fr 1.15fr;
@@ -524,7 +471,7 @@
 
     .b2b-actions .btn { width: 100%; }
 
-    /* Reviews — Крупные узнаваемые карточки Ozon и WB */
+    /* Reviews */
     .ratings-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -555,11 +502,7 @@
       border: 1px solid rgba(217, 70, 239, 0.45);
     }
 
-    .rating-left {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
+    .rating-left { display: flex; align-items: center; gap: 16px; }
 
     .mp-icon {
       width: 48px;
@@ -584,17 +527,8 @@
       line-height: 1.05;
     }
 
-    .rating-big small {
-      font-size: 15px;
-      color: var(--gold);
-      margin-left: 6px;
-    }
-
-    .rating-meta {
-      font-size: 13.5px;
-      color: var(--muted);
-      margin-top: 3px;
-    }
+    .rating-big small { font-size: 15px; color: var(--gold); margin-left: 6px; }
+    .rating-meta { font-size: 13.5px; color: var(--muted); margin-top: 3px; }
 
     .rating-go {
       font-size: 13.5px;
@@ -623,11 +557,7 @@
       gap: 14px;
     }
 
-    .rev p {
-      font-size: 14px;
-      color: #e4e4e7;
-      line-height: 1.52;
-    }
+    .rev p { font-size: 14px; color: #e4e4e7; line-height: 1.52; }
 
     .rev-meta {
       display: flex;
@@ -639,10 +569,8 @@
 
     .rev-meta strong { color: #ffffff; font-weight: 600; }
 
-    /* Итоговый блок в конце */
-    .final-cta {
-      padding: 20px 0 64px;
-    }
+    /* Closing CTA */
+    .final-cta { padding: 16px 0 60px; }
 
     .final-box {
       border-radius: 26px;
@@ -652,32 +580,21 @@
       border: 1px solid var(--line);
     }
 
-    .final-box h2 {
-      font-size: clamp(24px, 3.4vw, 36px);
-      margin-bottom: 10px;
-    }
-
-    .final-box p {
-      font-size: 15px;
-      color: var(--muted);
-      margin-bottom: 24px;
-    }
+    .final-box h2 { font-size: clamp(24px, 3.4vw, 36px); margin-bottom: 10px; }
+    .final-box p { font-size: 15px; color: var(--muted); margin-bottom: 24px; }
 
     .final-actions {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 12px;
-      max-width: 440px;
+      max-width: 460px;
       margin: 0 auto;
     }
 
     .final-actions .btn { width: 100%; }
 
     /* Footer */
-    footer {
-      border-top: 1px solid var(--line);
-      padding: 38px 0 34px;
-    }
+    footer { border-top: 1px solid var(--line); padding: 38px 0 34px; }
 
     .footer-top {
       display: flex;
@@ -712,15 +629,16 @@
     }
 
     @media (max-width: 960px) {
-      .products, .b2b-facts, .ratings-grid, .reviews-grid { grid-template-columns: 1fr; }
+      .products, .ratings-grid, .reviews-grid { grid-template-columns: 1fr; }
       .b2b-facts { grid-template-columns: repeat(2, 1fr); }
       .b2b-actions { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 700px) {
       .nav-links { display: none; }
-      .hero { padding: 88px 0 28px; }
-      section { padding: 48px 0; }
+      .hero { padding: 88px 0 22px; }
+      section { padding: 44px 0; }
+      #collections { padding-top: 22px; }
       .brand-svg { height: 40px; }
       .rating-go { display: none; }
     }
@@ -759,11 +677,11 @@
 
       <nav class="nav-links">
         <a href="#collections">Коллекции</a>
-        <a href="#wholesale">Опт и партнёрам</a>
+        <a href="#wholesale">Опт</a>
         <a href="#reviews">Отзывы</a>
       </nav>
 
-      <a href="#wholesale" class="nav-cta">Оптовый прайс →</a>
+      <a href="#wholesale" class="nav-cta">Купить оптом →</a>
     </div>
   </header>
 
@@ -774,7 +692,6 @@
         <span class="hero-eyebrow">Крафтовая мастерская · Подмосковье</span>
         <h1>Бомбочки для ванны,<br />которые хочется дарить.</h1>
 
-        <!-- Обе оценки строго в одну строку, с количеством отзывов и переходом в приложения -->
         <div class="hero-ratings">
           <a href="https://www.ozon.ru/product/bombochki-dlya-vanny-s-ukrasheniem-3-sht-s-syurprizom-skvirty-burlyashchie-shary-bolshie-s-shimmerom-3406124662/" class="hero-rating-link mp-link" data-mp="ozon">
             <span class="dot-ozon"></span>
@@ -791,23 +708,8 @@
         </div>
 
         <div class="hero-actions">
-          <a href="#collections" class="btn btn-white">Выбрать набор</a>
-          <a href="#wholesale" class="btn btn-gold">Опт и партнёрам</a>
-        </div>
-
-        <div class="hero-media">
-          <img
-            src="Gemini_Generated_Image_50c9bb32718d1c69.jpeg"
-            alt="Ассортимент коллекций SKVIRTY — большие бомбочки для ванны в серебристом дой-паке"
-          />
-        </div>
-        <p class="hero-caption">Ассортимент SKVIRTY · наборы по 3 шара в фирменном серебристом дой-паке</p>
-
-        <div class="thesis-bar">
-          <span>В 4× крупнее обычных</span>
-          <span>Плотный цвет воды</span>
-          <span>Французские отдушки и уход</span>
-          <span>Готовый подарок без переупаковки</span>
+          <a href="#collections" class="btn btn-white">Купить на Ozon / WB</a>
+          <a href="#wholesale" class="btn btn-gold">Купить оптом</a>
         </div>
       </div>
     </section>
@@ -907,20 +809,20 @@
 
           <div class="b2b-facts">
             <div class="b2b-fact">
-              <div class="b2b-num">100–170%</div>
-              <div class="b2b-cap">Наценка на полке. Есть наборы по 3 шт. и по 1 шт. в холщовом мешочке.</div>
+              <div class="b2b-num">130–190%</div>
+              <div class="b2b-cap">Наценка на полке. Наборы по 3 шт. и поштучно в холщовом мешочке.</div>
             </div>
             <div class="b2b-fact">
               <div class="b2b-num">От 15 000 ₽</div>
               <div class="b2b-cap">Первый тест миксом линеек. Стандарт — коробки по 37 комплектов.</div>
             </div>
             <div class="b2b-fact">
-              <div class="b2b-num">Брендирование</div>
-              <div class="b2b-cap">Ваш логотип на упаковке и любой сюрприз внутрь шара.</div>
+              <div class="b2b-num">Бесплатно до ТК</div>
+              <div class="b2b-cap">Сдадим груз в СДЭК, ПЭК или Деловые Линии в Клину. Отгрузка за 1–2 дня.</div>
             </div>
             <div class="b2b-fact">
-              <div class="b2b-num">Без НДС</div>
-              <div class="b2b-cap">Оплата по счёту, ЭДО, документы ЕАЭС. Доставка по всей РФ.</div>
+              <div class="b2b-num">Брендирование</div>
+              <div class="b2b-cap">Ваш логотип на упаковке и любой сюрприз внутрь шара.</div>
             </div>
           </div>
 
@@ -991,8 +893,8 @@
           <h2>SKVIRTY — время пробовать.</h2>
           <p>Закажите набор с доставкой за 1–2 дня или запросите оптовый прайс для вашего бизнеса.</p>
           <div class="final-actions">
-            <a href="#collections" class="btn btn-white">Выбрать набор</a>
-            <a href="https://t.me/+79773219377?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C%20%D0%BE%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81%20SKVIRTY." class="btn btn-gold" target="_blank" rel="noopener">Написать по опту</a>
+            <a href="#collections" class="btn btn-white">Купить на Ozon / WB</a>
+            <a href="https://t.me/+79773219377?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C%20%D0%BE%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81%20SKVIRTY." class="btn btn-gold" target="_blank" rel="noopener">Купить оптом</a>
           </div>
         </div>
       </div>
