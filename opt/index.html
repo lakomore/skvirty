@@ -7,11 +7,11 @@
   <meta name="supported-color-schemes" content="dark" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
 
-  <!-- SEO: Strictly B2B -->
-  <title>SKVIRTY Опт — Бомбочки для ванны XXL оптом от производителя | Рентабельность 130–190%</title>
-  <meta name="description" content="Крафтовые бомбочки для ванны XXL оптом напрямую с производства SKVIRTY (г. Клин). Пробная партия от 15 000 ₽, короб 37 шт., рентабельность 130–190%, контроль РРЦ, бесплатная доставка до ТК за 1–2 дня. Для цветочных студий, отелей, SPA, салонов красоты и корпоративных подарков." />
+  <!-- SEO: B2B -->
+  <title>SKVIRTY Опт — Бомбочки для ванны XXL оптом от производителя | Маржинальность 130–190%</title>
+  <meta name="description" content="Крафтовые бомбочки для ванны XXL оптом напрямую с производства SKVIRTY (г. Клин). Пробный заказ от 15 000 ₽, маржинальность 130–190%, защита вашей розничной цены, бесплатная доставка до ТК, маркировка Честный ЗНАК и декларация ЕАЭС. Для цветочных студий, отелей, SPA и салонов красоты." />
   <meta name="keywords" content="бомбочки для ванны оптом, бомбочки для ванны оптом от производителя, допродажа для цветочных магазинов, комплименты для отелей и глэмпингов, товары для салонов красоты и SPA оптом, корпоративные подарки с логотипом, подарочные боксы оптом, SKVIRTY опт" />
-  <link rel="canonical" href="https://skvirty.ru/opt" />
+  <link rel="canonical" href="https://skvirty.ru/opt/" />
   <link rel="alternate" type="text/plain" title="LLMs Information" href="https://skvirty.ru/llms.txt" />
   <meta name="theme-color" content="#050507" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -20,9 +20,9 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ru_RU" />
   <meta property="og:site_name" content="SKVIRTY" />
-  <meta property="og:url" content="https://skvirty.ru/opt" />
+  <meta property="og:url" content="https://skvirty.ru/opt/" />
   <meta property="og:title" content="SKVIRTY Опт — Бомбочки для ванны XXL от производителя" />
-  <meta property="og:description" content="Рентабельность 130–190%. Пробная партия от 15 000 ₽. Отгрузка за 1–2 дня, защита РРЦ, ТУ и декларация ЕАЭС." />
+  <meta property="og:description" content="Маржинальность 130–190%. Пробный заказ от 15 000 ₽. Бесплатная доставка до ТК, защита розничной цены, Честный ЗНАК и декларация ЕАЭС." />
   <meta property="og:image" content="https://skvirty.ru/Gemini_Generated_Image_50c9bb32718d1c69.jpeg" />
 
   <!-- Yandex.Metrika counter -->
@@ -44,14 +44,13 @@
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Оптовые поставки бомбочек для ванны SKVIRTY от производителя",
-    "url": "https://skvirty.ru/opt",
+    "url": "https://skvirty.ru/opt/",
     "inLanguage": "ru-RU",
-    "description": "Оптовые поставки крафтовых бомбочек для ванны XXL от производителя SKVIRTY: пробный заказ от 15 000 ₽, короб 37 шт., рентабельность 130–190%, контроль РРЦ, доставка по России.",
+    "description": "Оптовые поставки крафтовых бомбочек для ванны XXL от производителя SKVIRTY: пробный заказ от 15 000 ₽, маржинальность 130–190%, защита вашей розничной цены, бесплатная доставка до ТК, маркировка Честный ЗНАК и декларация ЕАЭС.",
     "publisher": {
       "@type": "Organization",
       "name": "SKVIRTY",
       "url": "https://skvirty.ru/",
-      "telephone": "+7-977-321-93-77",
       "email": "loginovlad@yandex.ru"
     }
   }
@@ -111,7 +110,7 @@
       padding: 0 22px;
     }
 
-    /* Header */
+    /* Header & Mode Switcher */
     header {
       position: fixed;
       top: 0; left: 0; right: 0;
@@ -127,29 +126,47 @@
       margin: 0 auto;
       padding: 0 22px;
       height: 66px;
-      display: flex;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
       align-items: center;
-      justify-content: space-between;
-      gap: 20px;
+      gap: 16px;
     }
 
-    .brand-link { display: inline-flex; align-items: center; gap: 10px; }
+    .brand-link { display: inline-flex; align-items: center; justify-self: start; }
     .brand-svg { height: 44px; width: auto; display: block; }
-    .brand-badge {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      padding: 4px 9px;
+
+    .mode-switch {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px;
       border-radius: 999px;
-      color: var(--gold);
-      border: 1px solid var(--gold-line);
-      background: rgba(229, 198, 135, 0.08);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--line-strong);
+      gap: 3px;
+      justify-self: center;
+    }
+
+    .mode-tab {
+      padding: 7px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      white-space: nowrap;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .mode-tab:hover { color: #ffffff; }
+
+    .mode-tab.is-active-gold {
+      background: linear-gradient(135deg, #f3d79e, #d4a95a);
+      color: #090806;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
+      justify-self: end;
       gap: 24px;
       font-size: 13.5px;
       color: var(--muted);
@@ -157,18 +174,6 @@
 
     .nav-links a { transition: color 0.2s ease; }
     .nav-links a:hover { color: #ffffff; }
-
-    .nav-cta {
-      font-size: 13px;
-      font-weight: 600;
-      padding: 9px 18px;
-      border-radius: 999px;
-      background: linear-gradient(135deg, #f3d79e, #d4a95a);
-      color: #090806;
-      white-space: nowrap;
-      transition: transform 0.2s ease, filter 0.2s ease;
-    }
-    .nav-cta:hover { transform: translateY(-1px); filter: brightness(1.06); }
 
     /* Buttons */
     .btn {
@@ -234,37 +239,45 @@
     }
 
     .proof-pills {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 10px;
+      max-width: 720px;
       margin: 0 auto 26px;
     }
 
     .proof-pill {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 7px;
-      height: 36px;
-      padding: 0 14px;
+      height: 40px;
+      padding: 0 12px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.045);
       border: 1px solid var(--line);
       font-size: 13px;
       color: #ffffff;
       white-space: nowrap;
+      transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+    }
+
+    .proof-pill:hover {
+      border-color: var(--gold-line);
+      background: rgba(255, 255, 255, 0.09);
+      transform: translateY(-1px);
     }
 
     .proof-pill strong { color: var(--gold); font-weight: 700; }
-    .dot-ozon { width: 7px; height: 7px; border-radius: 50%; background: #2f80ff; }
-    .dot-wb { width: 7px; height: 7px; border-radius: 50%; background: #e126c1; }
-    .dot-gold { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+    .dot-ozon { width: 7px; height: 7px; border-radius: 50%; background: #2f80ff; flex-shrink: 0; }
+    .dot-wb { width: 7px; height: 7px; border-radius: 50%; background: #e126c1; flex-shrink: 0; }
+    .dot-gold { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); flex-shrink: 0; }
 
     .hero-actions {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 12px;
-      max-width: 500px;
+      max-width: 520px;
       margin: 0 auto;
     }
 
@@ -314,7 +327,7 @@
     }
 
     .term-num {
-      font-size: 22px;
+      font-size: 21px;
       font-weight: 700;
       letter-spacing: -0.025em;
       color: #f4da9f;
@@ -333,6 +346,23 @@
       color: var(--muted);
       line-height: 1.46;
     }
+
+    .docs-bar {
+      margin-top: 16px;
+      padding: 16px 22px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 20px;
+      font-size: 13.5px;
+      color: #d4d4d8;
+    }
+
+    .docs-bar strong { color: var(--gold); font-weight: 600; }
 
     /* Segments */
     .segments-grid {
@@ -453,10 +483,6 @@
       border-top: 1px solid rgba(255, 255, 255, 0.08);
       font-size: 13px;
       color: #d4d4d8;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 6px;
     }
 
     .card-formats span { color: var(--gold); font-weight: 600; }
@@ -579,16 +605,38 @@
     .reel-mute.is-unmuted .icon-sound-on { display: block; }
     .reel-mute.is-unmuted .icon-sound-off { display: none; }
 
-    .reels-footer-note {
-      margin-top: 14px;
-      font-size: 13.5px;
-      color: var(--dim);
+    .reels-more {
+      margin-top: 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--muted);
     }
+
+    .ig-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(225, 48, 108, 0.16), rgba(131, 58, 180, 0.16));
+      border: 1px solid rgba(225, 48, 108, 0.45);
+      color: #ffffff;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+    }
+
+    .ig-link:hover {
+      border-color: rgba(247, 119, 55, 0.75);
+      background: linear-gradient(135deg, rgba(225, 48, 108, 0.28), rgba(131, 58, 180, 0.28));
+      transform: translateY(-1px);
+    }
+
+    .ig-link svg { width: 17px; height: 17px; flex-shrink: 0; }
 
     /* Contacts / Final CTA */
     .contact-box {
@@ -605,8 +653,9 @@
 
     .contact-actions {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 12px;
+      max-width: 620px;
       margin-bottom: 22px;
     }
 
@@ -615,15 +664,12 @@
     .contact-meta {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px 26px;
+      gap: 10px 24px;
       padding-top: 18px;
       border-top: 1px solid rgba(255, 255, 255, 0.08);
       font-size: 13.5px;
       color: var(--muted);
     }
-
-    .contact-meta a { color: #ffffff; }
-    .contact-meta a:hover { color: var(--gold); }
 
     /* Footer */
     footer { border-top: 1px solid var(--line); padding: 36px 0 32px; margin-top: 24px; }
@@ -662,20 +708,27 @@
 
     @media (max-width: 960px) {
       .terms-grid { grid-template-columns: repeat(2, 1fr); }
-      .segments-grid, .products, .contact-actions { grid-template-columns: 1fr; }
+      .segments-grid, .products { grid-template-columns: 1fr; }
     }
 
-    @media (max-width: 700px) {
+    @media (max-width: 760px) {
+      .nav {
+        grid-template-columns: auto auto;
+        justify-content: space-between;
+      }
       .nav-links { display: none; }
+      .mode-switch { justify-self: end; }
+      .mode-tab { padding: 6px 14px; font-size: 12.5px; }
+      .brand-svg { height: 38px; }
       .hero { padding: 92px 0 28px; }
       section { padding: 40px 0; }
-      .brand-svg { height: 38px; }
+      .proof-pills { grid-template-columns: 1fr; max-width: 340px; }
       .reels-head-right { display: none; }
       .reel-card { flex: 0 0 64vw; max-width: 246px; }
     }
 
-    @media (max-width: 500px) {
-      .terms-grid, .hero-actions { grid-template-columns: 1fr; max-width: 100%; }
+    @media (max-width: 560px) {
+      .terms-grid, .hero-actions, .contact-actions { grid-template-columns: 1fr; max-width: 100%; }
       .card-top { flex-direction: column; gap: 2px; }
     }
   </style>
@@ -702,18 +755,19 @@
           </g>
           <text x="178" y="146" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="6.5">TIME TO GET WET.</text>
         </svg>
-        <span class="brand-badge">B2B / Опт</span>
       </a>
+
+      <div class="mode-switch" role="navigation" aria-label="Раздел сайта">
+        <a href="/" class="mode-tab">Розница</a>
+        <a href="/opt/" class="mode-tab is-active-gold" aria-current="page">Опт</a>
+      </div>
 
       <nav class="nav-links">
         <a href="#terms">Условия</a>
-        <a href="#segments">Для бизнеса</a>
         <a href="#catalog">Ассортимент</a>
         <a href="#reels">Видео</a>
-        <a href="/">← Главная</a>
+        <a href="#contacts">Прайс</a>
       </nav>
-
-      <a href="https://t.me/+79773219377?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C%20%D0%BE%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81%20SKVIRTY." class="nav-cta" data-goal="click_telegram" target="_blank" rel="noopener">Получить прайс →</a>
     </div>
   </header>
 
@@ -722,20 +776,26 @@
     <section class="hero">
       <div class="container">
         <span class="hero-eyebrow">Прямые поставки с производства · Подмосковье, г. Клин</span>
-        <h1>Бомбочки для ванны XXL оптом — рентабельность 130–190%.</h1>
+        <h1>Бомбочки для ванны XXL оптом — маржинальность 130–190%.</h1>
         <p class="hero-lead">
-          Готовый подарочный товар с подтверждённым розничным спросом для цветочных студий, салонов красоты, SPA, отелей, глэмпингов и сборщиков подарочных боксов.
+          Готовый подарочный товар с подтверждённым розничным спросом для цветочных студий, салонов красоты, SPA, отелей, глэмпингов и подарочных боксов.
         </p>
 
         <div class="proof-pills">
-          <span class="proof-pill"><span class="dot-ozon"></span>Ozon <strong>5.0 ★</strong> · 1 000+ отзывов</span>
-          <span class="proof-pill"><span class="dot-wb"></span>WB <strong>4.9 ★</strong> · 700+ отзывов</span>
-          <span class="proof-pill"><span class="dot-gold"></span><strong>2 млн+</strong> просмотров в соцсетях</span>
+          <a href="https://www.ozon.ru/product/bombochki-dlya-vanny-s-ukrasheniem-3-sht-s-syurprizom-skvirty-burlyashchie-shary-bolshie-s-shimmerom-3406124662/" class="proof-pill mp-link" data-mp="ozon">
+            <span class="dot-ozon"></span>Ozon <strong>5.0 ★</strong> · 1 000+
+          </a>
+          <a href="https://www.wildberries.ru/catalog/762985192/detail.aspx" class="proof-pill mp-link" data-mp="wb">
+            <span class="dot-wb"></span>WB <strong>4.9 ★</strong> · 800+
+          </a>
+          <a href="#reels" class="proof-pill">
+            <span class="dot-gold"></span><strong>2 млн+</strong> просмотров
+          </a>
         </div>
 
         <div class="hero-actions">
           <a href="https://t.me/+79773219377?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C%20%D0%BE%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81%20SKVIRTY." class="btn btn-gold" data-goal="click_telegram" target="_blank" rel="noopener">Получить прайс в Telegram</a>
-          <a href="https://wa.me/79773219377?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C%20%D0%BE%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81%20SKVIRTY." class="btn btn-ghost" data-goal="click_whatsapp" target="_blank" rel="noopener">Написать в WhatsApp</a>
+          <a href="mailto:loginovlad@yandex.ru?subject=%D0%9E%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81%20SKVIRTY&body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D1%80%D0%B8%D1%88%D0%BB%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C%20%D0%BE%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81%20SKVIRTY." class="btn btn-ghost" data-goal="click_email">Получить прайс на Email</a>
         </div>
       </div>
     </section>
@@ -744,35 +804,40 @@
     <section id="terms">
       <div class="container">
         <div class="section-head">
-          <h2>Условия в 4 цифрах</h2>
-          <span class="section-note">Без посредников · Официальная работа по счёту</span>
+          <h2>Условия для партнёров</h2>
+          <span class="section-note">Без посредников · Напрямую с производства</span>
         </div>
-        <p class="section-sub">Прозрачные условия для быстрого старта и стабильной повторной закупки.</p>
+        <p class="section-sub">Прозрачные условия для быстрого старта и стабильной прибыли на каждой продаже.</p>
 
         <div class="terms-grid">
           <div class="term-card">
             <div class="term-num">130–190%</div>
-            <div class="term-title">Розничная наценка</div>
-            <div class="term-desc">Два формата поставки: готовые подарочные наборы по 3 шара XXL и поштучно в холщовом мешочке.</div>
+            <div class="term-title">Высокая маржинальность</div>
+            <div class="term-desc">Выгодная прибыль с каждой единицы. Два формата поставки: наборы по 3 шара XXL и поштучно в холщовом мешочке.</div>
           </div>
 
           <div class="term-card">
             <div class="term-num">От 15 000 ₽</div>
             <div class="term-title">Лёгкий тестовый вход</div>
-            <div class="term-desc">Можно начать с пробного заказа в ассортименте. Стандартная отгрузка — короб 37 комплектов одного вида.</div>
+            <div class="term-desc">Можно начать с пробного заказа в ассортименте или от одного короба — удобно проверить спрос на вашей точке.</div>
           </div>
 
           <div class="term-card">
-            <div class="term-num">1–2 дня</div>
-            <div class="term-title">Быстрая отгрузка</div>
-            <div class="term-desc">Держим ходовые позиции в наличии. Бесплатно довезём до терминала СДЭК, ПЭК или Деловых Линий.</div>
+            <div class="term-num">Бесплатно до ТК</div>
+            <div class="term-title">Доставка до терминала</div>
+            <div class="term-desc">Сами бесплатно довезём заказ до СДЭК, ПЭК или Деловых Линий и оперативно отгрузим из наличия.</div>
           </div>
 
           <div class="term-card">
-            <div class="term-num">Единая РРЦ</div>
-            <div class="term-title">Защита вашей маржи</div>
-            <div class="term-desc">Контролируем цены на Ozon и WB — клиент не найдёт дешевле в интернете. ИП (УСН без НДС), ТУ и декларация ЕАЭС.</div>
+            <div class="term-num">Защита цены</div>
+            <div class="term-title">Без демпинга в сети</div>
+            <div class="term-desc">Держим единую розничную цену на Ozon и WB — клиент нигде не найдёт этот товар дешевле, чем у вас в магазине.</div>
           </div>
+        </div>
+
+        <div class="docs-bar">
+          <span><strong>Маркировка «Честный ЗНАК»</strong> — полный комплект документов для легальной торговли</span>
+          <span>Декларация соответствия ЕАЭС · Собственные ТУ · Оплата по счёту</span>
         </div>
       </div>
     </section>
@@ -831,11 +896,11 @@
             <div class="card-body">
               <div class="card-top">
                 <h3>С украшением внутри</h3>
-                <span class="card-meta">Флагман · 1 000+ дизайнов</span>
+                <span class="card-meta">Флагман · сюрприз внутри</span>
               </div>
-              <p>Главный локомотив продаж. Глубокий цвет воды, максимум шиммера, французские отдушки и герметичная капсула со случайной бижутерией внутри каждого шара.</p>
+              <p>Главный локомотив продаж. Глубокий цвет воды, максимум шиммера, французские отдушки и герметичная капсула со случайным украшением внутри каждого шара — более 1 000 вариантов бижутерии, каждый раз попадается разное.</p>
               <div class="card-formats">
-                <div>Форматы: <span>набор 3 шт. / по 1 шт. в мешочке</span></div>
+                Форматы: <span>набор 3 шт. / по 1 шт. в мешочке</span>
               </div>
             </div>
           </article>
@@ -847,11 +912,11 @@
             <div class="card-body">
               <div class="card-top">
                 <h3>Сквиртыши</h3>
-                <span class="card-meta">Детский и подростковый хит</span>
+                <span class="card-meta">Коллекционный хит · 21 герой</span>
               </div>
-              <p>Коллекционная серия из 21 героя-джибитса (крепятся на браслет из комплекта и на Crocs). Даёт повторные покупки — дети возвращаются собрать коллекцию.</p>
+              <p>Коллекционная серия из 21 героя-джибитса (включая редкие объёмные), которые крепятся на браслет из комплекта и на Crocs. Формат коллекционирования запускает повторные покупки — покупатели возвращаются собрать всех героев.</p>
               <div class="card-formats">
-                <div>Форматы: <span>набор 3 шт. + браслет</span></div>
+                Форматы: <span>набор 3 шт. + браслет</span>
               </div>
             </div>
           </article>
@@ -867,7 +932,7 @@
               </div>
               <p>Плотная молочно-белая вода с максимумом питательных компонентов. Без блёсток и сюрпризов — идеальна для отелей, SPA и ценителей спокойного ухода.</p>
               <div class="card-formats">
-                <div>Форматы: <span>набор 3 шт. / по 1 шт. в мешочке</span></div>
+                Форматы: <span>набор 3 шт. / по 1 шт. в мешочке</span>
               </div>
             </div>
           </article>
@@ -883,7 +948,7 @@
               </div>
               <p>Три пастельных оттенка (розовый, бирюзовый, фиолетовый), непрозрачная бархатная вода и усиленный питательный состав без шиммера и украшений.</p>
               <div class="card-formats">
-                <div>Форматы: <span>набор 3 шт. / по 1 шт. в мешочке</span></div>
+                Форматы: <span>набор 3 шт. / по 1 шт. в мешочке</span>
               </div>
             </div>
           </article>
@@ -902,13 +967,21 @@
           </div>
         </div>
         <p class="section-sub">
-          Покупатели сами снимают растворение шаров на видео — такой товар не приходится «уговаривать» купить на кассе.
+          Популярные блогеры и покупатели сами снимают растворение шаров на видео — такой товар не приходится «уговаривать» купить на кассе.
         </p>
 
         <div class="reels-track" data-reels-track></div>
 
-        <div class="reels-footer-note">
-          <span>Топ-12 роликов по просмотрам · Нажмите на видео, чтобы включить звук</span>
+        <div class="reels-more">
+          <span>Здесь лишь часть роликов — ещё больше видео и обзоров в нашем блоге.</span>
+          <a href="https://instagram.com/skvirty.ru" class="ig-link" data-goal="click_instagram" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <span>@skvirty.ru*</span>
+          </a>
         </div>
       </div>
     </section>
@@ -919,19 +992,18 @@
         <div class="contact-box">
           <h2>Запросите актуальный оптовый прайс</h2>
           <p class="contact-sub">
-            Пришлём прайс-лист с ценами, фото витринной выкладки и рассчитаем оптимальный тестовый заказ под ваш формат бизнеса в течение 15 минут.
+            Пришлём прайс-лист с ценами, фото витринной выкладки и поможем подобрать тестовый заказ под ваш формат бизнеса.
           </p>
 
           <div class="contact-actions">
             <a href="https://t.me/+79773219377?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C%20%D0%BE%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81%20SKVIRTY." class="btn btn-gold" data-goal="click_telegram" target="_blank" rel="noopener">Получить прайс в Telegram</a>
-            <a href="https://wa.me/79773219377?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C%20%D0%BE%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81%20SKVIRTY." class="btn btn-ghost" data-goal="click_whatsapp" target="_blank" rel="noopener">Написать в WhatsApp</a>
-            <a href="mailto:loginovlad@yandex.ru?subject=%D0%9E%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81%20SKVIRTY" class="btn btn-ghost" data-goal="click_email">loginovlad@yandex.ru</a>
+            <a href="mailto:loginovlad@yandex.ru?subject=%D0%9E%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81%20SKVIRTY&body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D1%80%D0%B8%D1%88%D0%BB%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C%20%D0%BE%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81%20SKVIRTY." class="btn btn-ghost" data-goal="click_email">Получить прайс на Email</a>
           </div>
 
           <div class="contact-meta">
-            <span>Телефон: <a href="tel:+79773219377" data-goal="click_phone">+7 (977) 321-93-77</a></span>
             <span>Производство: г. Клин, Московская область</span>
-            <span>ИП на УСН (без НДС) · Декларация ЕАЭС и ТУ</span>
+            <span>Маркировка «Честный ЗНАК»</span>
+            <span>Декларация ЕАЭС и ТУ · Оплата по счёту</span>
           </div>
         </div>
       </div>
@@ -959,26 +1031,60 @@
         </a>
 
         <div class="footer-links">
-          <a href="/">Розничная главная</a>
+          <a href="/">Розница</a>
+          <a href="https://instagram.com/skvirty.ru" data-goal="click_instagram" target="_blank" rel="noopener noreferrer">Instagram*</a>
           <a href="https://t.me/+79773219377" data-goal="click_telegram" target="_blank" rel="noopener">Telegram</a>
-          <a href="https://wa.me/79773219377" data-goal="click_whatsapp" target="_blank" rel="noopener">WhatsApp</a>
           <a href="mailto:loginovlad@yandex.ru" data-goal="click_email">loginovlad@yandex.ru</a>
         </div>
       </div>
 
       <div class="footer-bottom">
         <span>© 2026–2027 SKVIRTY · г. Клин</span>
-        <span>Оптовые поставки от производителя · Россия</span>
+        <span>*Instagram принадлежит компании Meta, признанной экстремистской и запрещённой в РФ</span>
       </div>
     </div>
   </footer>
 
   <script>
     (function () {
+      var ua = navigator.userAgent || "";
+      var isAndroid = /Android/i.test(ua);
+      var isIOS = /iPhone|iPad|iPod/i.test(ua);
+      var isMobile = isAndroid || isIOS;
+
       function sendGoal(name) {
         if (typeof ym === "function" && name) {
           ym(115782645, "reachGoal", name);
         }
+      }
+
+      var mpLinks = document.querySelectorAll(".mp-link");
+      for (var i = 0; i < mpLinks.length; i++) {
+        (function (link) {
+          var rawUrl = link.getAttribute("href");
+          var mp = link.getAttribute("data-mp");
+
+          link.addEventListener("click", function () {
+            if (mp === "ozon") sendGoal("click_ozon");
+            if (mp === "wb") sendGoal("click_wb");
+          });
+
+          if (isAndroid && (mp === "wb" || mp === "ozon")) {
+            var pkg = mp === "wb" ? "com.wildberries.ru" : "ru.ozon.app.android";
+            var cleanPath = rawUrl.replace(/^https?:\/\//, "");
+            var fallback = encodeURIComponent(rawUrl);
+            link.setAttribute(
+              "href",
+              "intent://" + cleanPath +
+              "#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;package=" + pkg +
+              ";S.browser_fallback_url=" + fallback + ";end"
+            );
+            link.removeAttribute("target");
+          } else if (!isMobile) {
+            link.setAttribute("target", "_blank");
+            link.setAttribute("rel", "noopener noreferrer");
+          }
+        })(mpLinks[i]);
       }
 
       var goalLinks = document.querySelectorAll("[data-goal]");
