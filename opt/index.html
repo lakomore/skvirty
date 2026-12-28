@@ -1186,8 +1186,92 @@
 
         var prevBtn = document.querySelector("[data-reels-prev]");
         var nextBtn = document.querySelector("[data-reels-next]");
-        if (prevBtn) prevBtn.addEventListener("click", function () { track.scrollBy({ left: -500, behavior: "smooth" }); });
-        if (nextBtn) nextBtn.addEventListener("click", function () { track.scrollBy({ left: 500, behavior: "smooth" }); });
+        var wheelRaf = null;
+        var targetLeft = 0;
+
+        function stopWheelAnim() {
+          if (wheelRaf) {
+            cancelAnimationFrame(wheelRaf);
+            wheelRaf = null;
+          }
+        }
+
+        if (prevBtn) prevBtn.addEventListener("click", function () { stopWheelAnim(); track.scrollBy({ left: -500, behavior: "smooth" }); });
+        if (nextBtn) nextBtn.addEventListener("click", function () { stopWheelAnim(); track.scrollBy({ left: 500, behavior: "smooth" }); });
+
+        track.addEventListener("wheel", function (e) {
+          if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+          var maxScroll = track.scrollWidth - track.clientWidth;
+          if (maxScroll <= 0) return;
+
+          var atStart = track.scrollLeft <= 1 && (!wheelRaf || targetLeft <= 0);
+          var atEnd = track.scrollLeft >= maxScroll - 1 && (!wheelRaf || targetLeft >= maxScroll);
+          if ((e.deltaY < 0 && atStart) || (e.deltaY > 0 && atEnd)) return;
+
+          e.preventDefault();
+          track.style.scrollSnapType = "none";
+          track.style.scrollBehavior = "auto";
+
+          var dy = e.deltaMode === 1 ? e.deltaY * 33 : e.deltaY;
+          if (!wheelRaf) targetLeft = track.scrollLeft;
+          targetLeft = Math.max(0, Math.min(maxScroll, targetLeft + dy * 2));
+
+          if (!wheelRaf) {
+            (function animate() {
+              var diff = targetLeft - track.scrollLeft;
+              if (Math.abs(diff) < 0.8) {
+                track.scrollLeft = targetLeft;
+                wheelRaf = null;
+                return;
+              }
+              track.scrollLeft += diff * 0.18;
+              wheelRaf = requestAnimationFrame(animate);
+            })();
+          }
+        }, { passive: false });
+
+        var isDragging = false;
+        var wasDragged = false;
+        var dragStartX = 0;
+        var dragStartScroll = 0;
+        track.style.cursor = "grab";
+
+        track.addEventListener("dragstart", function (e) { e.preventDefault(); });
+        track.addEventListener("mousedown", function (e) {
+          if (e.button !== 0) return;
+          stopWheelAnim();
+          isDragging = true;
+          wasDragged = false;
+          dragStartX = e.pageX;
+          dragStartScroll = track.scrollLeft;
+          track.style.scrollSnapType = "none";
+          track.style.scrollBehavior = "auto";
+          track.style.cursor = "grabbing";
+          track.style.userSelect = "none";
+        });
+
+        window.addEventListener("mousemove", function (e) {
+          if (!isDragging) return;
+          var dx = e.pageX - dragStartX;
+          if (Math.abs(dx) > 6) wasDragged = true;
+          track.scrollLeft = dragStartScroll - dx;
+        });
+
+        window.addEventListener("mouseup", function () {
+          if (!isDragging) return;
+          isDragging = false;
+          track.style.cursor = "grab";
+          track.style.userSelect = "";
+          setTimeout(function () { wasDragged = false; }, 0);
+        });
+
+        track.addEventListener("click", function (e) {
+          if (wasDragged) {
+            e.preventDefault();
+            e.stopPropagation();
+            wasDragged = false;
+          }
+        }, true);
 
         var cards = track.querySelectorAll(".reel-card");
         var sectionVisible = false;
